@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://cdn.boxicons.com/3.0.3/fonts/basic/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+
+    <div class="indicadores">
+    
+            <div class="cel-top">
+                <h4>Total de produtos</h4>
+                <div class="info-botton">
+                    <h3>1240</h3>
+                    <div class="icon">
+                    <i class='bx  bx-garage'    ></i> 
+                    </div>
+                </div>
+            </div>
+            <div class="cel-top">
+                <h4>Valor total</h4>
+                <div class="info-botton">
+                    <h3>R$ 12240</h3>
+                    <div class="icon">
+                    <i class='bx  bx-print-dollar'    ></i> 
+                    </div>
+                </div>
+            </div>
+            <div class="cel-top">
+                <h4>outra coisa</h4>
+                <div class="info-botton">
+                    <h3>1240</h3>
+                    <div class="icon">
+                    <i class='bx  bx-search'    ></i> 
+                    </div>
+                </div>
+            </div>
+        
+    </div>
+<div class="pesquisa-add">
+<div class="esquerda">
+    <input type="text" placeholder="Pesquise" class="pesq-inpu">
+    <button class="pesq">Pesquisar</button>
+</div>
+<div class="direita">
+    <button class="add-produto" id="btAdd">Adicionar novo produto</button>
+</div>
+
+</div>
+    
+    <table id="tableAdd">
+        <tr>
+            <th>imagem</th>
+            <th>cor</th>
+            <th>nome</th>
+            <th>codigo</th>
+            <th>estoque total</th>
+            <th>+/-</th>
+            <th>valor compra</th>
+            <th>valor de venda</th>
+            <th>valor total</th>
+            <th>Edit</th>
+        </tr>
+        <tr>
+            <td>
+                <img src="./img/41bNCkmY8-L.jpg" alt="">
+            </td>
+            <td>
+                prata
+            </td>
+            <td>
+                torneira inox
+            </td>
+            <td>
+                12265
+            </td>
+            <td>
+                25
+            </td>
+            <td>
+                <span>1</span><button>-</button>
+                <input class="in-value" type="number">
+                <button>add</button>
+                <button>+</button><span>1</span>
+            </td>
+            <td>
+                R$ 98,68
+            </td>
+            <td>
+                R$ 120,00
+            </td>
+            <td>
+                R$ 2450,00
+            </td>
+            <td>
+                <button>Editar</button>
+                <button>Excluir</button>
+            </td>
+        </tr>
+    </table>
+<div class="modal">
+    <div class="container">
+        <div class="esq">
+            <label for="image">Imagem</label>
+            <label for="color">Cor</label>
+            <label for="name">Nome</label>
+            <label for="cod">Código</label>
+            <label for="storage">Estoque</label>
+            <label for="price">Preço compra</label>
+            <label for="price-sell">Preço venda</label>
+            <button id="close">Fechar</button>
+        </div>
+        <div class="dir">
+            <input id="file" type="file" id="arquivo">
+            <input id="color" type="text">
+            <input id="name" type="text">
+            <input id="cod" type="text">
+            <input id="storage" type="number">
+            <input id="price" type="number">
+            <input id="price-sell" type="number">
+           <button id="send">Enviar</button>
+
+        </div>
+            
+    </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

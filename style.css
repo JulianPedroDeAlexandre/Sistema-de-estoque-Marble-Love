@@ -1,0 +1,229 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    min-width: 90vw;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: #121212;
+    color: #eee;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: small;
+}
+th, td{
+    border: 1px solid black;
+    padding: 5px;
+    text-align: center;
+    margin: 5px;
+    border-radius: 3px;
+    box-shadow: 0 0 10px rgba(255,255,255,0.1);
+
+}
+
+table{
+    width: 85vw;
+    box-shadow: 0 0 10px rgba(255,255,255,0.1);
+
+}
+
+img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+td{
+    margin: auto;
+}
+
+.indicadores{
+    margin: 50px 0 50px 0;
+    width: 85vw;
+    height: auto;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.cel-top{
+    text-align: center;
+    border: 1px solid black;
+    width: 300px;
+    border-radius: 5px;
+    padding: 5px;
+    box-shadow: 0 0 10px rgba(255,255,255,0.1);
+}
+
+.info-botton{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    margin: 5px 20px 5px 20px;
+}
+
+.icon{
+    height: 30px;
+    width: 30px;
+    background-color: grey;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.in-value{
+    width: 50px;
+}
+
+button{
+    border-radius: 5px;
+    border: 1px solid black;
+    padding: 2px 6px 2px 6px;
+    margin: 3px;
+    background-color: #1e1e1e;
+    border: solid 1px #555;
+    color: #eee;
+    cursor: pointer;
+}
+
+.add-produto, .pesq{
+    border-radius: 5px;
+    border: 1px solid black;
+    padding: 2px 6px 2px 6px;
+    margin: 3px;
+    background-color: #1e1e1e;
+    border: solid 1px #555;
+    color: #eee;
+    cursor: pointer;
+    height: 35px;
+}
+
+.pesq-inpu{
+    border-radius: 5px;
+    border: 1px solid black;
+    padding: 2px 6px 2px 6px;
+    margin: 3px;
+    background-color: #1e1e1e;
+    border: solid 1px #555;
+    color: #eee;
+    cursor: pointer;
+    height: 35px;
+}
+
+button:active{
+    transform: scale(90%);
+}
+
+button:hover{
+    background-color: #333;
+}
+
+.pesquisa-add{
+    width: 85vw;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 40px;
+}
+
+
+.modal{
+    display: none;
+
+}
+
+
+.modal.ativa{
+    display: block;
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  max-width: 700px;
+  margin: 0 auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%)
+}
+
+.esq {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* gap: 15px; */
+  /* flex: 1; */
+  min-width: 150px;
+}
+
+.esq label {
+  font-weight: 300;
+  font-size: 20px;
+  color: #333;
+  margin: 15px 0 15px 0;
+}
+
+.dir {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+  flex: 2;
+  min-width: 250px;
+}
+
+.dir input[type="text"],
+.dir input[type="number"],
+.dir input[type="file"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.dir input:focus {
+  border-color: #0077cc;
+  box-shadow: 0 0 0 2px rgba(0, 119, 204, 0.2);
+  outline: none;
+}
+
+.dir button {
+  margin-top: 10px;
+  align-self: flex-start;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: #0077cc;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.dir button:hover {
+  background-color: #005fa3;
+}
+
+input[type="file"] {
+  background-color: #f8f9fa;
+  border: 1px dashed #aaa;
+  padding: 10px;
+  cursor: pointer;
+}
+
